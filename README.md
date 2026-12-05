@@ -298,12 +298,3 @@ Run all tests:
 
 ---
 
-## 14. Screenshots
-
-*(Placeholders — capture live browser screenshots after launching Tomcat locally on `http://localhost:8081/meditrack/`)*
-
-- **Landing Page & Authentication:** `<!-- docs/screenshots/login-dashboard-placeholder.png -->`
-- **Unified Dashboard:** `<!-- docs/screenshots/dashboard-placeholder.png -->`
-- **Health Profile & Dynamic BMI:** `<!-- docs/screenshots/health-profile-bmi-placeholder.png -->`
-- **Medicines & Daily Reminders:** `<!-- docs/screenshots/reminders-placeholder.png -->`
-- **Health Analytics & Printable Report:** `<!-- docs/screenshots/health-report-placeholder.png -->`

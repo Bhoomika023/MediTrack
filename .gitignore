@@ -1,0 +1,29 @@
+# Compiled Java classes and Maven build output
+target/
+*.class
+*.war
+
+# Log and runtime files
+*.log
+logs/
+hs_err_pid*.log
+
+# Sensitive database configuration containing real credentials
+src/main/resources/db.properties
+
+# Uploaded medical documents and local runtime storage
+meditrack_storage/
+uploads/
+storage/
+
+# IDE and Editor configuration files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Operating System files
+.DS_Store
+Thumbs.db

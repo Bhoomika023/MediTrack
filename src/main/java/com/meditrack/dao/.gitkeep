@@ -1,0 +1,3 @@
+# Package com.meditrack.dao
+# Contains Data Access Object classes performing SQL JDBC operations.
+# Will be populated in subsequent stages.

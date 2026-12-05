@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MediTrack – Personal Health Record &amp; Medicine Management</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="<%= contextPath %>/css/style.css">
 </head>
 <body>
 
@@ -173,6 +173,6 @@
         </div>
     </footer>
 
-    <script src="js/app.js"></script>
+    <script src="<%= contextPath %>/js/app.js"></script>
 </body>
 </html>
